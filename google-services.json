@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673579567831",
+    "project_id": "local-service-providers-1fc6e",
+    "storage_bucket": "local-service-providers-1fc6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673579567831:android:5d952c4b75475eb1303e92",
+        "android_client_info": {
+          "package_name": "com.edard.localserviceproviders"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwr3Eb7a1OOzkiHPPqv3-TgYHwKwPQToE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
